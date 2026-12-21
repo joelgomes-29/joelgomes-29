@@ -7,9 +7,17 @@
 Recife, PE — Brasil
 
 [![Email](https://img.shields.io/badge/E--mail-joel.gomes.silva2003%40gmail.com-0A66C2?style=flat-square&logo=maildotru&logoColor=white)](mailto:joel.gomes.silva2003@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-perfil-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO)
 
 </div>
+
+---
+
+|  |  |
+| --- | --- |
+| **Atuação** | Produto completo — API, automação, frontend operacional e deploy |
+| **Stack principal** | TypeScript · NestJS · PostgreSQL · Playwright · Docker |
+| **Código público** | [df-office-updates](https://github.com/joelgomes-29/df-office-updates) — canal de atualização OTA com verificação de integridade e rollback |
+| **Contato** | [joel.gomes.silva2003@gmail.com](mailto:joel.gomes.silva2003@gmail.com) |
 
 ---
 
@@ -24,10 +32,12 @@ financeira sem intervenção humana — atendimento conduzido por IA, dados vali
 um robô Playwright operando o portal ponta a ponta.
 
 Trabalho o produto inteiro: modelagem de dados, API, automação, frontend operacional e deploy.
+O que me interessa num sistema é o que acontece quando algo falha — e é por isso que quase tudo
+que escrevo tem um caminho de degradação pensado antes de ir para produção.
 
 ---
 
-## Experiência técnica em projetos
+## Projetos
 
 ### CrefazON — Plataforma de originação de crédito
 
@@ -37,8 +47,8 @@ refinanciamento veicular.
 | Camada | Implementação |
 | --- | --- |
 | **API** | NestJS + TypeScript, organizada em módulos por domínio: clientes, propostas, documentos, endereços, dados bancários e profissionais |
-| **Atendimento** | Bot de WhatsApp integrado à Evolution API e à Meta Cloud API, com webhooks para recebimento de mensagens |
-| **Atendimento conversacional** | Coleta de dados conduzida por LLM, com motor local determinístico como fallback quando o provedor está indisponível |
+| **Mensageria** | Bot de WhatsApp integrado à Evolution API e à Meta Cloud API, com webhooks para recebimento de mensagens |
+| **Coleta de dados** | Conversa conduzida por LLM, com motor local determinístico como fallback quando o provedor está indisponível |
 | **Validação** | CPF validado por dígito verificador, datas e CEP checados na entrada — antes de qualquer chamada ao portal |
 | **Automação web** | Robô Playwright que faz login, simula, seleciona a oferta, envia documentos e acompanha a proposta no portal da financeira |
 | **Dados** | Supabase / PostgreSQL, com persistência de estado parcial para retomar atendimentos interrompidos |
@@ -73,7 +83,7 @@ FG Consultoria. O servidor do escritório se atualiza sozinho, sem ninguém copi
 Publicar uma versão é copiar o ZIP, atualizar o manifesto e dar push — o parque encontra sozinho.
 O repositório carrega apenas o programa: nenhum dado de cliente, credencial ou base trafega nele.
 
-> Este é o repositório público do meu portfólio — dá para ler o script de atualização inteiro.
+É o repositório aberto deste perfil: o script de atualização está lá inteiro, dá para ler.
 
 ---
 
@@ -94,7 +104,6 @@ O repositório carrega apenas o programa: nenhum dado de cliente, credencial ou 
 
 **Frontend**
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 
 **Infraestrutura**
